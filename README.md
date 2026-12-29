@@ -23,8 +23,8 @@ Each project is drawn as its own system. Click a sheet to open the repository.
 
 <p>
   <a href="https://github.com/terekh373/urlshortener-aspnet-angular"><img src="assets/work-url-shortener.svg" width="49.5%" alt="URL Shortener: ASP.NET Core 8 API and Angular 21 client, built solo. Four projects: API, Core, Infrastructure, Tests. Identity and JWT roles, 13 tests with xUnit, EF Core InMemory and Moq."></a>
-  <a href="https://github.com/terekh373/React_CourseWork"><img src="assets/work-taskflow.svg" width="49.5%" alt="TaskFlow: real-time Kanban board, first of 5 course projects, built solo. React, Redux, Express, Socket.IO, MongoDB. Live on Vercel, Render and MongoDB Atlas."></a>
-  <a href="https://github.com/terekh373/crypto-tracker-wpf"><img src="assets/work-cryptotracker.svg" width="49.5%" alt="CryptoTracker: WPF desktop app on .NET 8 with strict MVVM, LiveCharts price history and a converter, powered by the CoinGecko API."></a>
+  <a href="https://github.com/terekh373/React_CourseWork"><img src="assets/work-taskflow.svg" width="49.5%" alt="TaskFlow: real-time Kanban board, first of 5 course projects, built solo. React, Express, Socket.IO, MongoDB. Live on Vercel, Render and MongoDB Atlas."></a>
+  <a href="https://github.com/terekh373/crypto-tracker-wpf"><img src="assets/work-cryptotracker.svg" width="49.5%" alt="CryptoTracker: WPF desktop app on .NET 8 with MVVM, LiveCharts price history and a converter, powered by the CoinGecko API."></a>
   <a href="https://github.com/terekh373/HabitGhost_Csharp_dotNET"><img src="assets/work-habitghost.svg" width="49.5%" alt="HabitGhost: habit and goal tracker for Windows, first of 4 teams in the IT STEP cohort. I led a team of four and built the WinForms client; it talks over TCP to a teammate's server on SQL Server."></a>
 </p>
 
@@ -45,7 +45,7 @@ TaskFlow is live at **[react-course-work-mu.vercel.app](https://react-course-wor
 
 ## Toolbox
 
-<img src="assets/stack.svg" width="100%" alt="Core: C#, .NET 8, ASP.NET Core Web API, EF Core, LINQ, MS SQL Server, Identity, JWT. Frontend: Angular, RxJS, React, Redux, TypeScript, JavaScript, HTML, CSS, Bootstrap. Design and tests: OOP, SOLID, Clean Architecture, MVVM, Repository, Dependency injection, xUnit, Moq. Tools: Git and GitHub, GitHub Actions, Docker, Swagger and OpenAPI, code review, Agile and Scrum. Also familiar: WPF, WinForms, Dapper, PostgreSQL, Node.js and Express, Prisma, Redis, MongoDB, C and C++, Python.">
+<img src="assets/stack.svg" width="100%" alt="Core: C#, .NET 8, ASP.NET Core Web API, EF Core, LINQ, MS SQL Server, Identity, JWT. Frontend: Angular, RxJS, React, TypeScript, JavaScript, HTML, CSS, Bootstrap. Design and tests: OOP, SOLID, layered architecture, MVVM, Repository, Dependency injection, xUnit, Moq. Tools: Git and GitHub, GitHub Actions, Docker, Swagger and OpenAPI, code review, Agile and Scrum. Also familiar: WPF, WinForms, Dapper, PostgreSQL, Node.js and Express, Prisma, Redis, MongoDB, C and C++, Python.">
 
 ## Background
 
